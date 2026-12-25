@@ -18,6 +18,12 @@ Individual wallet valuation, invested capital, profit and loss, performance hist
 
 ![Wallet dashboard with valuation metrics, a weekly performance chart and equity holdings](docs/wallet-dashboard.png)
 
+## AI portfolio assistant
+
+The assistant uses your wallet data to answer follow-up questions. In this example, it explains which wallet needs currency conversion when you switch the portfolio view from USD to PLN.
+
+![Chat showing that the polska wallet needs conversion in the USD view and the USA wallet in the PLN view](docs/portfolio-assistant.png)
+
 ## Features
 
 - Manage multiple wallets, record purchases and sales, and track holdings, cash and withdrawals.
